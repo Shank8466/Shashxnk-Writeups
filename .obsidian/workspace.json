@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "writeups/tryhackme/Web and Linux/Easy/CheeseCTF Walkthrough.md",
+                "file": "writeups/tryhackme/Web and Linux/Easy/Mkingdom Walkthrough.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CheeseCTF Walkthrough"
+              "title": "Mkingdom Walkthrough"
             }
           }
         ],
@@ -205,6 +205,8 @@
   },
   "active": "561246eb8223ab3b",
   "lastOpenFiles": [
+    "writeups/tryhackme/Web and Linux/Easy/CheeseCTF Walkthrough.md",
+    "writeups/PortSwigger/File Upload Vuln/Lab 5 - Web shell upload via obfuscated file extension.md",
     "writeups/tryhackme/Web and Linux/Easy/Creative Walkthrough.md",
     "writeups/tryhackme/Web and Linux/Easy/U.A. High School.md",
     "Images/Pasted image 20261211141226.png",
@@ -217,7 +219,6 @@
     "Images/Pasted image 20261211131527.png",
     "Images/Pasted image 20261211130939.png",
     "Images/Pasted image 20261211125051.png",
-    "writeups/tryhackme/Web and Linux/Easy/CheeseCTF Walkthrough.md",
     "writeups/tryhackme/Web and Linux/Easy/Billing Walkthrough.md",
     "writeups/PortSwigger/File Upload Vuln/Lab 4 - Web shell upload via extension blacklist bypass.md",
     "writeups/tryhackme/Web and Linux/Easy/Light.md",
