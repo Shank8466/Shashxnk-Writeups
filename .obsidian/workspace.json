@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "writeups/tryhackme/Web and Linux/Easy/Cat Pictures 2 Walkthrough.md",
+                "file": "writeups/tryhackme/Web and Linux/Easy/Opacity Walkthrough.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Cat Pictures 2 Walkthrough"
+              "title": "Opacity Walkthrough"
             }
           }
         ],
@@ -205,20 +205,20 @@
   },
   "active": "561246eb8223ab3b",
   "lastOpenFiles": [
-    "Images/Pasted image 20260907223514.png",
-    "Images/Pasted image 20260907211037.png",
-    "Images/Pasted image 20260907210905.png",
-    "Images/Pasted image 20260907210715.png",
-    "Images/Pasted image 20260907210507.png",
-    "Images/Pasted image 20260907210341.png",
-    "Images/Pasted image 20260831122648.png",
-    "Images/Pasted image 20260831122624.png",
-    "Images/Pasted image 20260831122429.png",
-    "Images/Pasted image 20260831122210.png",
-    "Images/Pasted image 20260831121733.png",
+    "writeups/tryhackme/Web and Linux/Easy/Cat Pictures 2 Walkthrough.md",
+    "writeups/tryhackme/Web and Linux/Easy/Opacity Walkthrough.md",
+    "Images/Pasted image 20260926165644.png",
+    "Images/Pasted image 20260926165824.png",
+    "Images/Pasted image 20260926165934.png",
+    "Images/Pasted image 20260926170153.png",
+    "Images/Pasted image 20260926170701.png",
+    "Images/Pasted image 20260926172005.png",
+    "Images/Pasted image 20260926194355.png",
+    "Images/Pasted image 20260926194713.png",
+    "Images/Pasted image 20260926195116.png",
+    "Images/Pasted image 20260926195253.png",
     "writeups/tryhackme/Web and Linux/Easy/Mkingdom Walkthrough.md",
     "Images/Drawing 2026-02-27 00.29.08.excalidraw.md",
-    "writeups/tryhackme/Web and Linux/Easy/Cat Pictures 2 Walkthrough.md",
     "writeups/tryhackme/Web and Linux/Easy/CheeseCTF Walkthrough.md",
     "writeups/PortSwigger/File Upload Vuln/Lab 5 - Web shell upload via obfuscated file extension.md",
     "writeups/tryhackme/Web and Linux/Easy/Creative Walkthrough.md",
