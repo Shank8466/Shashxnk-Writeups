@@ -27,12 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "writeups/tryhackme/Web and Linux/Easy/Opacity Walkthrough.md",
+                "file": "writeups/PortSwigger/API Sec/Lab 1 - Exploiting an API endpoint using documentation.md",
                 "mode": "preview",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Opacity Walkthrough"
+              "title": "Lab 1 - Exploiting an API endpoint using documentation"
             }
           }
         ],
@@ -205,18 +208,22 @@
   },
   "active": "561246eb8223ab3b",
   "lastOpenFiles": [
-    "writeups/tryhackme/Web and Linux/Easy/Cat Pictures 2 Walkthrough.md",
     "writeups/tryhackme/Web and Linux/Easy/Opacity Walkthrough.md",
-    "Images/Pasted image 20260926165644.png",
-    "Images/Pasted image 20260926165824.png",
-    "Images/Pasted image 20260926165934.png",
-    "Images/Pasted image 20260926170153.png",
-    "Images/Pasted image 20260926170701.png",
-    "Images/Pasted image 20260926172005.png",
-    "Images/Pasted image 20260926194355.png",
-    "Images/Pasted image 20260926194713.png",
-    "Images/Pasted image 20260926195116.png",
-    "Images/Pasted image 20260926195253.png",
+    "Images/Pasted image 20261226124024.png",
+    "Images/Pasted image 20261226123942.png",
+    "Images/Pasted image 20261226123508.png",
+    "Images/Pasted image 20261226123448.png",
+    "Images/Pasted image 20261225130136.png",
+    "Images/Pasted image 20261225130100.png",
+    "Images/Pasted image 20261225125833.png",
+    "Images/Pasted image 20261225125700.png",
+    "Images/Pasted image 20261225125558.png",
+    "Images/Pasted image 20261225123820.png",
+    "writeups/PortSwigger/API Sec/Lab 3 - Exploiting a mass assignment vulnerability.md",
+    "writeups/PortSwigger/API Sec/Lab 2 - Finding and exploiting an unused API endpoint.md",
+    "writeups/PortSwigger/API Sec/Lab 1 - Exploiting an API endpoint using documentation.md",
+    "writeups/PortSwigger/API Sec",
+    "writeups/tryhackme/Web and Linux/Easy/Cat Pictures 2 Walkthrough.md",
     "writeups/tryhackme/Web and Linux/Easy/Mkingdom Walkthrough.md",
     "Images/Drawing 2026-02-27 00.29.08.excalidraw.md",
     "writeups/tryhackme/Web and Linux/Easy/CheeseCTF Walkthrough.md",
@@ -241,15 +248,10 @@
     "writeups/tryhackme/Web and Linux",
     "writeups/PortSwigger/Business Logic/Lab 12 - Flawed enforcement of business rules.md",
     "writeups/PortSwigger/SSRF/Lab 3 - SSRF with blacklist-based input filter.md",
-    "writeups/PortSwigger/SSRF/Lab 2 - Basic SSRF against another back-end system.md",
-    "writeups/PortSwigger/Business Logic/Lab 2 - 2FA broken logic.md",
-    "writeups/tryhackme/Web/Easy/Speed Chatting.md",
-    "Images/Multi Billion Dollar Ideas.md",
     "writeups/PortSwigger/Untitled/desktop.ini",
     "writeups/PortSwigger/Business Logic",
     "writeups/PortSwigger/SSRF",
     "writeups/PortSwigger/XSS/Reflected Xss",
-    "writeups/PortSwigger/XSS/New folder",
-    "writeups/PortSwigger/XSS/DOM Based Xss/New folder"
+    "writeups/PortSwigger/XSS/New folder"
   ]
 }
