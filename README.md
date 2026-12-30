@@ -77,17 +77,6 @@ A selection of my most interesting technical investigations:
 
 **Environment:** Kali Linux, Linux, Windows
 
-## 📌 Documentation Standards
-
-My writeups aim to provide more than just solutions.
-
-* Explain the underlying vulnerability and its root cause.
-* Include relevant commands with appropriate placeholders.
-* Explain why a particular technique or approach was used.
-* Document failed attempts and troubleshooting where useful.
-* Include the security impact and remediation.
-* Avoid publishing sensitive information, private keys, credentials, or real-world victim data.
-
 ## ⚖️ Disclaimer
 
 All research and testing documented here are conducted in authorized environments, including intentionally vulnerable machines, educational labs, and CTF platforms.
