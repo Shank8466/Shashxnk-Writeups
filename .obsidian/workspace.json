@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "writeups/tryhackme/Web and Linux/Easy/FoolsMate.md",
+                "file": "writeups/tryhackme/Web and Linux/Easy/Tryheartme Walkthrough.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -35,7 +35,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "FoolsMate"
+              "title": "Tryheartme Walkthrough"
             }
           }
         ],
@@ -208,18 +208,20 @@
   },
   "active": "561246eb8223ab3b",
   "lastOpenFiles": [
+    "Images/Pasted image 20261231001934.png",
+    "Images/Pasted image 20261231001859.png",
+    "Images/Pasted image 20261231001750.png",
+    "Images/Pasted image 20261231001728.png",
+    "Images/Pasted image 20261231001447.png",
+    "Images/Pasted image 20261231001301.png",
+    "Images/Pasted image 20261231000944.png",
+    "writeups/tryhackme/Web and Linux/Easy/FoolsMate.md",
     "writeups/PortSwigger/API Sec/Lab 1 - Exploiting an API endpoint using documentation.md",
     "writeups/tryhackme/Web and Linux/Easy/Opacity Walkthrough.md",
     "Images/Pasted image 20261226124024.png",
     "Images/Pasted image 20261226123942.png",
     "Images/Pasted image 20261226123508.png",
     "Images/Pasted image 20261226123448.png",
-    "Images/Pasted image 20261225130136.png",
-    "Images/Pasted image 20261225130100.png",
-    "Images/Pasted image 20261225125833.png",
-    "Images/Pasted image 20261225125700.png",
-    "Images/Pasted image 20261225125558.png",
-    "Images/Pasted image 20261225123820.png",
     "writeups/PortSwigger/API Sec/Lab 3 - Exploiting a mass assignment vulnerability.md",
     "writeups/PortSwigger/API Sec/Lab 2 - Finding and exploiting an unused API endpoint.md",
     "writeups/PortSwigger/API Sec",
@@ -247,7 +249,6 @@
     "writeups/tryhackme/Web and Linux/Easy",
     "writeups/tryhackme/Web and Linux",
     "writeups/PortSwigger/Business Logic/Lab 12 - Flawed enforcement of business rules.md",
-    "writeups/PortSwigger/SSRF/Lab 3 - SSRF with blacklist-based input filter.md",
     "writeups/PortSwigger/Untitled/desktop.ini",
     "writeups/PortSwigger/Business Logic",
     "writeups/PortSwigger/SSRF",
