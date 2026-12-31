@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "writeups/tryhackme/Web and Linux/Easy/Tryheartme Walkthrough.md",
+                "file": "writeups/tryhackme/Web and Linux/Easy/Tech_Supp0rt.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -35,7 +35,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Tryheartme Walkthrough"
+              "title": "Tech_Supp0rt"
             }
           }
         ],
@@ -208,6 +208,7 @@
   },
   "active": "561246eb8223ab3b",
   "lastOpenFiles": [
+    "writeups/tryhackme/Web and Linux/Easy/Tryheartme Walkthrough.md",
     "Images/Pasted image 20261231001934.png",
     "Images/Pasted image 20261231001859.png",
     "Images/Pasted image 20261231001750.png",
@@ -221,7 +222,6 @@
     "Images/Pasted image 20261226124024.png",
     "Images/Pasted image 20261226123942.png",
     "Images/Pasted image 20261226123508.png",
-    "Images/Pasted image 20261226123448.png",
     "writeups/PortSwigger/API Sec/Lab 3 - Exploiting a mass assignment vulnerability.md",
     "writeups/PortSwigger/API Sec/Lab 2 - Finding and exploiting an unused API endpoint.md",
     "writeups/PortSwigger/API Sec",
